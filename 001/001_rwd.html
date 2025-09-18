@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--viewport resi jak se ma chovat stranka na jinych zarizenich, je to pomer 1:1 1.0-->
+    <title>Document</title>
+</head>
+<style>
+    img{
+        width: 20vw;
+        min-width: 200px;
+        max-width: 700px;
+    }
+    h1{
+        font-size: 5em;
+    }
+    div{
+        display: flex;
+        flex-wrap: wrap;
+    }/*@media muzeme nastavit specificke vlastnosti CSS, ktere se projevi dle podminek u specifikych velikosti obrazovek*/
+    @media (max-width: 600px){
+        h1{
+            font-size: 20px;
+        }
+        p{
+            font-size: 1em;
+        }
+        div{
+            flex-direction: column;
+        }
+    }
+</style>
+<body>
+    <h1>ukazka rwd</h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Laborum, dolores asperiores? Molestiae, eaque. Id facere, quas architecto harum itaque veniam iure officia expedita deserunt aspernatur neque facilis corporis dicta saepe.</p>
+
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Laborum, dolores asperiores? Molestiae, eaque. Id facere, quas architecto harum itaque veniam iure officia expedita deserunt aspernatur neque facilis corporis dicta saepe.</p>
+    
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Laborum, dolores asperiores? Molestiae, eaque. Id facere, quas architecto harum itaque veniam iure officia expedita deserunt aspernatur neque facilis corporis dicta saepe.</p>
+    <div>
+    <img src="max.jpg" alt="" srcset="">
+    <img src="max.jpg" alt="" srcset="">
+    <img src="max.jpg" alt="" srcset="">
+    </div>
+</body>
+</html>
