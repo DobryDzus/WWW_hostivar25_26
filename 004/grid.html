@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <h1>grid - automaticka sirka sloupcu</h1>
+    <div class="container">
+        <!--deklaruje grid-->
+        <div class="row">
+            <!--samotna col pocita automaticky pocet sloupcu, podle deklarovanych col v jednom radku - u lichych poctu ma levy krajni sloupec hodnotu +1-->
+            <div class="col">
+                1
+            </div>
+            <div class="col">
+                2
+            </div>
+            <div class="col">
+                3
+            </div>
+        </div>
+        <div class="row">
+            <div class="col">
+                1
+            </div>
+            <div class="col">
+                2
+            </div>
+            <div class="col">
+                3
+            </div>
+            <div class="col">
+                4
+            </div>
+        </div>
+    </div>
+    <h1>nastaveni vlastni sirky sloupce</h1>
+    <div class="container">
+        <div class="row">
+            <div class="col" style="background-color: red;">
+                permonik - tenhle doplnuje zbytek
+            </div>
+            <div class="col-8" style="background-color: aqua;">
+                big big - spojeny 8 sloupcu
+            </div>
+            <div class="col-1" style="background-color: green;">
+                minisek - 1 sloupec
+            </div>
+        </div>
+    </div>
+    <h1>grid - breakpointy</h1>
+    <!--
+    Extra small	        None	<576px
+    Small	            sm	    ≥576px
+    Medium	            md	    ≥768px
+    Large	            lg	    ≥992px
+    Extra large	        xl	    ≥1200px
+    Extra extra large	xxl	    ≥1400px
+-->
+    <div class="container">
+        <div class="row">
+            <div class="col-md-5">
+                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ab sapiente sint praesentium repellendus, esse voluptatibus. Vel a, voluptatibus reiciendis blanditiis hic obcaecati, dolorem, voluptate impedit asperiores rerum officiis laudantium quo! Lorem ipsum dolor sit amet, consectetur adipisicing elit. Deserunt laboriosam maxime pariatur quasi excepturi rerum. Quisquam magni nemo a perspiciatis, aliquam vel dicta quibusdam, possimus consequuntur repellendus accusamus unde rerum! Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat ea officiis, quae unde recusandae fuga delectus nihil doloribus totam. Soluta dolorem debitis velit quasi culpa mollitia sit alias porro ex. Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis harum placeat dolor, similique velit dolores deleniti minus. Id eos repellendus neque dicta asperiores non! Voluptates aliquam libero nostrum repellat mollitia!
+            </div>
+            <div class="col-md">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem amet tempora at debitis perspiciatis assumenda, expedita adipisci, enim suscipit qui nobis minus vel ipsum nam sint dolor eos quas delectus.
+            </div>
+            <div class="col-md">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum rem sequi excepturi unde adipisci vel nisi cupiditate, natus architecto optio perferendis nesciunt porro possimus. Reiciendis tempore minima rem velit suscipit.
+            </div>
+        </div>
+    </div>
+
+
+</body>
+
+</html>
